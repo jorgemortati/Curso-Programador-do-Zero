@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Programação do Zero</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar Styles */
+        nav {
+            background: #1e3a8a;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3b82f6;
+        }
+
+        nav ul li a.active {
+            color: #3b82f6;
+            border-bottom: 2px solid #3b82f6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #1e3a8a;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        section p, section ul {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        section ul {
+            list-style: none;
+            padding-left: 1rem;
+        }
+
+        section ul li {
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        section ul li::before {
+            content: "✔";
+            color: #3b82f6;
+            position: absolute;
+            left: -1.5rem;
+        }
+
+        .highlight {
+            background: #e0f2fe;
+            padding: 1rem;
+            border-left: 5px solid #1e3a8a;
+            margin: 1rem 0;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+
+            section p, section ul {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            nav ul li a {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#" class="active">Sobre</a></li>
+            <li><a href="ofertas.html">Ofertas</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Sobre Nosso Curso de Desenvolvimento Web</h1>
+        <p>Descubra como transformar sua paixão por tecnologia em habilidades práticas para criar sites incríveis!</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>O Que Nosso Curso Ensina</h2>
+            <p>No nosso curso, você aprenderá as principais tecnologias para desenvolvimento web, com foco em:</p>
+            <ul>
+                <li><strong>HTML:</strong> Estruture páginas web com semântica e acessibilidade.</li>
+                <li><strong>CSS:</strong> Estilize sites com layouts responsivos e designs modernos.</li>
+                <li><strong>JavaScript:</strong> Adicione interatividade e dinamismo às suas aplicações.</li>
+            </ul>
+            <div class="highlight">
+                <p>Você sairá do curso sabendo criar sites profissionais do zero, prontos para o mercado!</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Para Que Serve Aprender HTML, CSS e JavaScript?</h2>
+            <p>Essas tecnologias são a base do desenvolvimento web. Com elas, você pode:</p>
+            <ul>
+                <li>Criar sites e aplicações web visualmente atraentes e funcionais.</li>
+                <li>Desenvolver interfaces responsivas que funcionam em qualquer dispositivo.</li>
+                <li>Entrar no mercado de tecnologia, com alta demanda por desenvolvedores front-end.</li>
+                <li>Construir projetos pessoais, como portfólios, blogs ou lojas virtuais.</li>
+            </ul>
+            <div class="highlight">
+                <p>Essas habilidades abrem portas para carreiras em tecnologia, freelancing ou empreendedorismo digital!</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Como Funciona o Curso</h2>
+            <p>Nosso curso é projetado para ser prático, acessível e envolvente:</p>
+            <ul>
+                <li><strong>Aulas Práticas:</strong> Aprenda construindo projetos reais desde o primeiro dia.</li>
+                <li><strong>Suporte Contínuo:</strong> Tire dúvidas com instrutores experientes.</li>
+                <li><strong>Flexibilidade:</strong> Estude no seu ritmo, com acesso a aulas gravadas e materiais complementares.</li>
+                <li><strong>Certificado:</strong> Receba um certificado ao concluir o curso.</li>
+            </ul>
+            <div class="highlight">
+                <p>Nosso método combina teoria e prática para garantir que você esteja pronto para o mercado de trabalho!</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Junte-se ao nosso curso e comece sua jornada no desenvolvimento web hoje mesmo!</p>
+    </footer>
+</body>
+</html>

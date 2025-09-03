@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas - Curso de Desenvolvimento Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar Styles */
+        nav {
+            background: #1e3a8a;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3b82f6;
+        }
+
+        nav ul li a.active {
+            color: #3b82f6;
+            border-bottom: 2px solid #3b82f6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .course-card i {
+            font-size: 4rem;
+            color: #3b82f6;
+            margin-bottom: 1rem;
+        }
+
+        .course-card h2 {
+            color: #1e3a8a;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .course-card p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .prices {
+            background: #e0f2fe;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        .prices p {
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            nav ul li a {
+                font-size: 1rem;
+            }
+
+            .course-card h2 {
+                font-size: 1.5rem;
+            }
+
+            .course-card p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="#" class="active">Ofertas</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Nossas Ofertas de Cursos Avançados</h1>
+        <p>Explore nossos cursos em Node.js e React.js com opções de pagamento flexíveis e acessíveis!</p>
+    </header>
+
+    <div class="container">
+        <div class="courses-grid">
+            <div class="course-card">
+                <i class="fab fa-node-js"></i>
+                <h2>Curso de Node.js</h2>
+                <p>Aprenda a construir aplicações back-end escaláveis com Node.js, incluindo APIs, servidores e integração com bancos de dados.</p>
+                <div class="prices">
+                    <p>R$ 36,90 mensalmente</p>
+                    <p>ou</p>
+                    <p>R$ 44,90 vitalício</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <i class="fab fa-react"></i>
+                <h2>Curso de React.js</h2>
+                <p>Domine a criação de interfaces de usuário dinâmicas e componentes reutilizáveis com React.js, hooks e estado avançado.</p>
+                <div class="prices">
+                    <p>R$ 36,90 mensalmente</p>
+                    <p>ou</p>
+                    <p>R$ 44,90 vitalício</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Junte-se aos nossos cursos e avance na sua carreira em desenvolvimento web hoje mesmo!</p>
+    </footer>
+</body>
+</html>

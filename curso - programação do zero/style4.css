@@ -1,0 +1,132 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f7f9fb;
+    color: #333;
+    line-height: 1.8;
+  }
+  
+  /* Container geral */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Cabeçalho */
+  header {
+    background: linear-gradient(to right, #0059ff, #00c6ff);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  header h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    font-size: 1.2em;
+  }
+  
+  /* Módulos */
+  .module {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+  }
+  
+  .module h2 {
+    color: #0059ff;
+    margin-bottom: 25px;
+  }
+  
+  /* Aulas */
+  .lesson {
+    margin-bottom: 30px;
+  }
+  
+  .lesson h3 {
+    color: #222;
+    margin-bottom: 10px;
+  }
+  
+  .lesson p {
+    margin-bottom: 10px;
+  }
+  
+  /* Blocos de código */
+  pre {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-left: 5px solid #0059ff;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin-bottom: 10px;
+  }
+  
+  code {
+    font-family: 'Courier New', monospace;
+    font-size: 0.95em;
+  }
+  
+  /* Rodapé */
+  footer {
+    background-color: #1a1a1a;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 2em;
+    }
+  
+    .module {
+      padding: 20px;
+    }
+  
+    pre {
+      font-size: 0.85em;
+    }
+  }
+  
+/* Botão de voltar para home */
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 50px auto;
+    background-color: #0059ff;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .back-button:hover {
+    background-color: #003ecb;
+    transform: translateY(-2px);
+  }
+  
+  .back-button:active {
+    transform: scale(0.97);
+  }
+  

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso Básico de Programação do Zero: HTML e CSS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background-color: #34495e;
+      padding: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #3498db;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      background: white;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      color: #34495e;
+    }
+    code {
+      background: #f8f8f8;
+      padding: 0.2rem 0.5rem;
+      border-radius: 3px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    pre {
+      background: #f8f8f8;
+      padding: 1rem;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    ul, ol {
+      margin: 1rem 0;
+      padding-left: 2rem;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #2c3e50;
+      color: white;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+    .next-module-btn {
+      display: inline-block;
+      background-color: #3498db;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    .next-module-btn:hover {
+      background-color: #2980b9;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      nav a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Curso Básico de Programação: HTML e CSS</h1>
+  </header>
+  <nav>
+    <a href="#modulo1">Módulo 1: Introdução ao HTML</a>
+    <a href="#modulo2">Módulo 2: Introdução ao CSS</a>
+  </nav>
+  <main>
+    <section id="modulo1">
+      <h2>Módulo 1: Introdução ao HTML</h2>
+
+      <h3>1. O que é HTML?</h3>
+      <p>HTML (HyperText Markup Language) é a linguagem padrão para criar páginas web. Ele define a estrutura e o conteúdo de uma página, como títulos, parágrafos, imagens e links.</p>
+
+      <h3>2. Estrutura Básica de um Arquivo HTML</h3>
+      <p>Todo arquivo HTML segue uma estrutura básica. Aqui está um exemplo:</p>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Minha Primeira Página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Bem-vindo ao Curso de HTML!&lt;/h1&gt;
+  &lt;p&gt;Este é um parágrafo simples.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+      <ul>
+        <li><code>&lt;!DOCTYPE html&gt;</code>: Declara que o documento é HTML5.</li>
+        <li><code>&lt;html lang="pt-br"&gt;</code>: Define o idioma da página (português do Brasil).</li>
+        <li><code>&lt;head&gt;</code>: Contém metadados, como codificação (<code>charset</code>) e título (<code>&lt;title&gt;</code>).</li>
+        <li><code>&lt;body&gt;</code>: Contém o conteúdo visível da página.</li>
+      </ul>
+
+      <h3>3. Tags HTML Básicas</h3>
+      <p>Tags são os blocos de construção do HTML. Elas são escritas entre <code>&lt;</code> e <code>&gt;</code> e geralmente vêm em pares (abertura e fechamento).</p>
+
+      <h4>a) Títulos</h4>
+      <p>Usamos as tags <code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code> para criar títulos de diferentes tamanhos:</p>
+      <pre>
+&lt;h1&gt;Título Principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+&lt;h3&gt;Título Menor&lt;/h3&gt;
+      </pre>
+
+      <h4>b) Parágrafos</h4>
+      <p>A tag <code>&lt;p&gt;</code> cria parágrafos:</p>
+      <pre>
+&lt;p&gt;Este é um parágrafo de texto.&lt;/p&gt;
+      </pre>
+
+      <h4>c) Links</h4>
+      <p>A tag <code>&lt;a&gt;</code> cria links clicáveis:</p>
+      <pre>
+&lt;a href="https://www.exemplo.com"&gt;Visite o Exemplo&lt;/a&gt;
+      </pre>
+      <ul>
+        <li><code>href</code>: Define o destino do link.</li>
+      </ul>
+
+      <h4>d) Imagens</h4>
+      <p>A tag <code>&lt;img&gt;</code> insere imagens (não requer tag de fechamento):</p>
+      <pre>
+&lt;img src="imagem.jpg" alt="Descrição da imagem"&gt;
+      </pre>
+      <ul>
+        <li><code>src</code>: Caminho da imagem.</li>
+        <li><code>alt</code>: Texto alternativo para acessibilidade.</li>
+      </ul>
+
+      <h4>e) Listas</h4>
+      <p>Existem dois tipos principais de listas:</p>
+      <ul>
+        <li><strong>Não ordenada</strong> (<code>&lt;ul&gt;</code> com <code>&lt;li&gt;</code>):</li>
+        <pre>
+&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+        </pre>
+        <li><strong>Ordenada</strong> (<code>&lt;ol&gt;</code> com <code>&lt;li&gt;</code>):</li>
+        <pre>
+&lt;ol&gt;
+  &lt;li&gt;Primeiro&lt;/li&gt;
+  &lt;li&gt;Segundo&lt;/li&gt;
+&lt;/ol&gt;
+        </pre>
+      </ul>
+
+      <h3>4. Estruturando uma Página</h3>
+      <p>Use tags semânticas para organizar o conteúdo:</p>
+      <ul>
+        <li><code>&lt;header&gt;</code>: Cabeçalho da página.</li>
+        <li><code>&lt;nav&gt;</code>: Navegação (menu).</li>
+        <li><code>&lt;main&gt;</code>: Conteúdo principal.</li>
+        <li><code>&lt;footer&gt;</code>: Rodapé.</li>
+      </ul>
+      <p>Exemplo:</p>
+      <pre>
+&lt;header&gt;
+  &lt;h1&gt;Minha Página&lt;/h1&gt;
+&lt;/header&gt;
+&lt;nav&gt;
+  &lt;a href="#home"&gt;Home&lt;/a&gt; | &lt;a href="#sobre"&gt;Sobre&lt;/a&gt;
+&lt;/nav&gt;
+&lt;main&gt;
+  &lt;p&gt;Conteúdo principal da página.&lt;/p&gt;
+&lt;/main&gt;
+&lt;footer&gt;
+  &lt;p&gt;Rodapé com informações de contato.&lt;/p&gt;
+&lt;/footer&gt;
+      </pre>
+
+      <h3>5. Exercício Prático</h3>
+      <p>Crie um arquivo HTML com:</p>
+      <ol>
+        <li>Um título <code>&lt;h1&gt;</code> com o texto "Minha Página Pessoal".</li>
+        <li>Um parágrafo <code>&lt;p&gt;</code> apresentando quem você é.</li>
+        <li>Uma lista não ordenada <code>&lt;ul&gt;</code> com 3 hobbies.</li>
+        <li>Um link para um site que você gosta.</li>
+        <li>Uma imagem (use um link online para o <code>src</code>).</li>
+      </ol>
+      <p>Exemplo de solução:</p>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Minha Página Pessoal&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Minha Página Pessoal&lt;/h1&gt;
+  &lt;p&gt;Olá, meu nome é [Seu Nome] e estou aprendendo HTML!&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Programar&lt;/li&gt;
+    &lt;li&gt;Ler livros&lt;/li&gt;
+    &lt;li&gt;Viajar&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;a href="https://www.exemplo.com"&gt;Meu site favorito&lt;/a&gt;
+  &lt;img src="https://via.placeholder.com/150" alt="Imagem de exemplo"&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+
+      <h3>6. Próximos Passos</h3>
+      <p>No próximo módulo, aprenderemos sobre <strong>CSS</strong> para estilizar a página, adicionando cores, fontes e layouts. Por enquanto, pratique criando sua própria página HTML com base no exercício acima!</p>
+      <a href="./index3.html" class="next-module-btn">Acessar Módulo 2: Introdução ao CSS</a>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Curso de HTML e CSS. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
